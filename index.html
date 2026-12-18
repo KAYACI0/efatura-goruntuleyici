@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; frame-src 'self' blob: data:; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>e-Fatura Görüntüleyici</title>
+  <meta name="description" content="Türkiye ve Avrupa e-faturalarını tarayıcıda açın, tek tabloda görün, hesaplarını kontrol edin, Excel'e aktarın. Dosyalar bilgisayarınızdan çıkmaz.">
+  <meta name="theme-color" content="#1d4ed8">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/app.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <img src="icons/icon.svg" alt="" width="32" height="32">
+      <div>
+        <h1 data-i18n="app.title">e-Fatura Görüntüleyici</h1>
+        <p class="tagline" data-i18n="app.tagline">Dosyalarınız bilgisayarınızdan çıkmaz.</p>
+      </div>
+    </div>
+    <div class="top-actions">
+      <button type="button" id="btn-open" class="primary" data-i18n="btn.open">Dosya seç</button>
+      <button type="button" id="btn-sample" data-i18n="btn.sample">Örnekle dene</button>
+      <button type="button" id="btn-clear" hidden data-i18n="btn.clear">Temizle</button>
+      <button type="button" id="btn-install" hidden data-i18n="btn.install">Uygulamayı yükle</button>
+      <button type="button" id="btn-lang" class="lang" data-i18n="btn.lang" data-i18n-aria="btn.lang.aria" aria-label="Switch to English">EN</button>
+    </div>
+    <input type="file" id="file-input" multiple accept=".xml,.zip,.pdf,application/xml,text/xml,application/zip,application/pdf" hidden>
+  </header>
+
+  <main>
+    <section id="drop" class="drop" tabindex="0" aria-label="Dosya bırakma alanı" data-i18n-aria="drop.aria">
+      <div class="drop-inner">
+        <svg width="48" height="48" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zm-1 7V3.5L18.5 9zM8 13h8v2H8zm0 4h8v2H8zm0-8h3v2H8z"/></svg>
+        <h2 data-i18n="drop.title">e-Fatura dosyalarını buraya bırakın</h2>
+        <p data-i18n="drop.text">XML dosyaları ya da içinde XML olan ZIP arşivleri. Yüzlerce dosyayı birden açabilirsiniz.</p>
+        <p class="muted" data-i18n="drop.privacy">Hiçbir dosya sunucuya gönderilmez; her şey bu tarayıcı sekmesinde işlenir. İnternet bağlantısı olmadan da çalışır.</p>
+      </div>
+    </section>
+
+    <section id="workspace" hidden>
+      <div id="summary" class="summary"></div>
+      <div class="toolbar">
+        <input type="search" id="search" placeholder="Ara: fatura no, firma, VKN, ETTN" aria-label="Faturalarda ara" data-i18n-placeholder="search.placeholder" data-i18n-aria="search.aria">
+        <select id="filter-type" aria-label="Tipe göre süz" data-i18n-aria="filter.type.aria">
+          <option value="">Tüm tipler</option>
+        </select>
+        <select id="filter-party" aria-label="Firma rolü" data-i18n-aria="filter.party.aria">
+          <option value="" data-i18n="filter.party.both">Satıcı ve alıcı</option>
+          <option value="supplier" data-i18n="filter.party.supplier">Yalnız satıcıda ara</option>
+          <option value="customer" data-i18n="filter.party.customer">Yalnız alıcıda ara</option>
+        </select>
+        <div class="spacer"></div>
+        <button type="button" id="btn-xlsx" class="primary" data-i18n="btn.xlsx">Excel'e aktar</button>
+        <button type="button" id="btn-csv">CSV</button>
+      </div>
+      <div class="table-wrap">
+        <table id="list" class="list">
+          <thead>
+            <tr>
+              <th data-sort="issueDate" data-i18n="col.date">Tarih</th>
+              <th data-sort="id" data-i18n="col.no">Fatura no</th>
+              <th data-sort="type" data-i18n="col.type">Tip</th>
+              <th data-sort="supplier" data-i18n="col.supplier">Satıcı</th>
+              <th data-sort="customer" data-i18n="col.customer">Alıcı</th>
+              <th data-sort="vat" class="num" data-i18n="col.vat">KDV</th>
+              <th data-sort="payable" class="num" data-i18n="col.payable">Ödenecek</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <p id="list-empty" class="muted" hidden data-i18n="list.empty">Aramaya uyan fatura yok.</p>
+      <details id="errors" class="errors" hidden>
+        <summary></summary>
+        <ul></ul>
+      </details>
+    </section>
+  </main>
+
+  <dialog id="detail" aria-labelledby="detail-title">
+    <div class="detail-head">
+      <h2 id="detail-title">Fatura</h2>
+      <div class="tabs" role="tablist">
+        <button type="button" role="tab" data-tab="summary" aria-selected="true" data-i18n="tab.summary">Özet</button>
+        <button type="button" role="tab" data-tab="original" aria-selected="false" data-i18n="tab.original">Orijinal görünüm</button>
+        <button type="button" role="tab" data-tab="xml" aria-selected="false">XML</button>
+      </div>
+      <div class="detail-actions">
+        <button type="button" id="btn-prev" aria-label="Önceki fatura" data-i18n-aria="btn.prev">&lsaquo;</button>
+        <button type="button" id="btn-next" aria-label="Sonraki fatura" data-i18n-aria="btn.next">&rsaquo;</button>
+        <button type="button" id="btn-print" data-i18n="btn.print">Yazdır</button>
+        <button type="button" id="btn-download" data-i18n="btn.download">XML indir</button>
+        <button type="button" id="btn-close" data-i18n="btn.close">Kapat</button>
+      </div>
+    </div>
+    <div class="detail-body">
+      <div data-panel="summary" id="panel-summary"></div>
+      <div data-panel="original" hidden>
+        <p id="original-status" class="muted"></p>
+        <iframe id="original-frame" title="Faturanın orijinal görünümü" data-i18n-title="frame.title" sandbox="allow-same-origin allow-modals"></iframe>
+        <iframe id="pdf-frame" title="Faturanın PDF hali" data-i18n-title="frame.pdf" hidden></iframe>
+      </div>
+      <div data-panel="xml" hidden><pre id="xml-view"></pre></div>
+    </div>
+  </dialog>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <footer class="foot">
+    <span data-i18n="foot.license">Kaynak kodu açık; ticari olmayan kullanım için ücretsiz.</span>
+    <a href="https://github.com/KAYACI0/efatura-goruntuleyici" rel="noopener">GitHub</a>
+    <span class="muted" data-i18n="foot.disclaimer">Bu araç bilgi amaçlıdır; faturanın geçerliliğini veya imzasını doğrulamaz.</span>
+  </footer>
+</body>
+</html>

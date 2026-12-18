@@ -1,0 +1,16 @@
+{
+  "name": "efatura-goruntuleyici",
+  "version": "1.0.0",
+  "description": "Türkiye ve Avrupa e-faturalarını (UBL-TR, Peppol, XRechnung, ZUGFeRD/Factur-X) tarayıcıda, sunucuya yüklemeden açan, hesaplarını kontrol eden ve Excel'e aktaran araç.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "npx serve .",
+    "test": "node --test tests/*.test.mjs",
+    "samples": "python3 scripts/make-samples.py samples && python3 scripts/make-eu-samples.py samples"
+  },
+  "keywords": ["e-fatura", "e-arsiv", "ubl-tr", "gib", "e-invoice", "peppol", "xrechnung", "zugferd", "factur-x", "en16931", "xml", "excel", "pwa"],
+  "repository": { "type": "git", "url": "https://github.com/KAYACI0/efatura-goruntuleyici.git" },
+  "homepage": "https://kayaci0.github.io/efatura-goruntuleyici/",
+  "license": "PolyForm-Noncommercial-1.0.0"
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#1d4ed8"/>
+  <path d="M160 96h140l84 84v220a32 32 0 0 1-32 32H160a32 32 0 0 1-32-32V128a32 32 0 0 1 32-32z" fill="#ffffff"/>
+  <path d="M300 96v60a24 24 0 0 0 24 24h60z" fill="#c7d7fb"/>
+  <rect x="172" y="220" width="168" height="20" rx="10" fill="#1d4ed8"/>
+  <rect x="172" y="268" width="168" height="20" rx="10" fill="#93b1f5"/>
+  <rect x="172" y="316" width="104" height="20" rx="10" fill="#93b1f5"/>
+  <text x="172" y="190" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="700" fill="#1d4ed8">e</text>
+</svg>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Invoice xmlns="urn:oasis:names:specification:ubl:schema:xsd:Invoice-2"
+  xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2"
+  xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2"
+  xmlns:ext="urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2">
+  <cbc:UBLVersionID>2.1</cbc:UBLVersionID>
+  <cbc:CustomizationID>TR1.2</cbc:CustomizationID>
+  <cbc:ProfileID>EARSIVFATURA</cbc:ProfileID>
+  <cbc:ID>ORA2026000000042</cbc:ID>
+  <cbc:CopyIndicator>false</cbc:CopyIndicator>
+  <cbc:UUID>2d9e4b1c-7a60-4f3e-8c21-6b5a4c3d2e1f</cbc:UUID>
+  <cbc:IssueDate>2026-12-17</cbc:IssueDate>
+  <cbc:IssueTime>18:05:31</cbc:IssueTime>
+  <cbc:InvoiceTypeCode>SATIS</cbc:InvoiceTypeCode>
+  <cbc:Note>Bu fatura demo amaçlı oluşturulmuş örnek bir belgedir.</cbc:Note><cbc:Note>Gönderim Şekli: ELEKTRONIK</cbc:Note>
+  <cbc:DocumentCurrencyCode>TRY</cbc:DocumentCurrencyCode>
+  <cbc:LineCountNumeric>2</cbc:LineCountNumeric>
+  
+  <cac:AdditionalDocumentReference>
+    <cbc:ID>2d9e4b1c-7a60-4f3e-8c21-6b5a4c3d2e1f</cbc:ID><cbc:IssueDate>2026-12-17</cbc:IssueDate><cbc:DocumentType>XSLT</cbc:DocumentType>
+    <cac:Attachment><cbc:EmbeddedDocumentBinaryObject characterSetCode="UTF-8" encodingCode="Base64" filename="ornek.xslt" mimeCode="application/xml">PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHhzbDpzdHlsZXNoZWV0IHZlcnNpb249IjEuMCIgeG1sbnM6eHNsPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L1hTTC9UcmFuc2Zvcm0iCiAgeG1sbnM6Y2FjPSJ1cm46b2FzaXM6bmFtZXM6c3BlY2lmaWNhdGlvbjp1Ymw6c2NoZW1hOnhzZDpDb21tb25BZ2dyZWdhdGVDb21wb25lbnRzLTIiCiAgeG1sbnM6Y2JjPSJ1cm46b2FzaXM6bmFtZXM6c3BlY2lmaWNhdGlvbjp1Ymw6c2NoZW1hOnhzZDpDb21tb25CYXNpY0NvbXBvbmVudHMtMiIKICB4bWxuczppbnY9InVybjpvYXNpczpuYW1lczpzcGVjaWZpY2F0aW9uOnVibDpzY2hlbWE6eHNkOkludm9pY2UtMiIKICBleGNsdWRlLXJlc3VsdC1wcmVmaXhlcz0iY2FjIGNiYyBpbnYiPgogIDx4c2w6b3V0cHV0IG1ldGhvZD0iaHRtbCIgZW5jb2Rpbmc9IlVURi04IiBpbmRlbnQ9InllcyIvPgogIDx4c2w6dGVtcGxhdGUgbWF0Y2g9Ii8iPgogICAgPGh0bWw+PGhlYWQ+PHRpdGxlPkZhdHVyYTwvdGl0bGU+CiAgICA8c3R5bGU+CiAgICAgIGJvZHl7Zm9udC1mYW1pbHk6QXJpYWwsSGVsdmV0aWNhLHNhbnMtc2VyaWY7Zm9udC1zaXplOjEycHg7Y29sb3I6IzExMTttYXJnaW46MjRweH0KICAgICAgaDF7Zm9udC1zaXplOjIwcHg7bWFyZ2luOjAgMCA0cHh9IC5ib3h7Ym9yZGVyOjFweCBzb2xpZCAjOTk5O3BhZGRpbmc6OHB4O21hcmdpbjo2cHggMH0KICAgICAgdGFibGV7Ym9yZGVyLWNvbGxhcHNlOmNvbGxhcHNlO3dpZHRoOjEwMCV9IHRkLHRoe2JvcmRlcjoxcHggc29saWQgIzk5OTtwYWRkaW5nOjRweCA2cHh9CiAgICAgIHRoe2JhY2tncm91bmQ6I2VlZX0gLnJ7dGV4dC1hbGlnbjpyaWdodH0gLmRlbW97Y29sb3I6I2EwMDtmb250LXdlaWdodDpib2xkfQogICAgICAuZ3JpZHtkaXNwbGF5OmZsZXg7Z2FwOjEycHh9IC5ncmlkIC5ib3h7ZmxleDoxfQogICAgPC9zdHlsZT48L2hlYWQ+PGJvZHk+CiAgICAgIDxwIGNsYXNzPSJkZW1vIj7DllJORUsgRkFUVVJBIC0gR0VSw4dFSyBERcSexLBMRMSwUjwvcD4KICAgICAgPGgxPjx4c2w6dmFsdWUtb2Ygc2VsZWN0PSIvL2NiYzpQcm9maWxlSUQiLz4gLyA8eHNsOnZhbHVlLW9mIHNlbGVjdD0iLy9jYmM6SW52b2ljZVR5cGVDb2RlIi8+PC9oMT4KICAgICAgPGRpdiBjbGFzcz0iZ3JpZCI+CiAgICAgICAgPGRpdiBjbGFzcz0iYm94Ij48Yj5TQVRJQ0k8L2I+PGJyLz4KICAgICAgICAgIDx4c2w6dmFsdWUtb2Ygc2VsZWN0PSIvL2NhYzpBY2NvdW50aW5nU3VwcGxpZXJQYXJ0eS9jYWM6UGFydHkvY2FjOlBhcnR5TmFtZS9jYmM6TmFtZSIvPjxici8+CiAgICAgICAgICBWS046IDx4c2w6dmFsdWUtb2Ygc2VsZWN0PSIvL2NhYzpBY2NvdW50aW5nU3VwcGxpZXJQYXJ0eS9jYWM6UGFydHkvY2FjOlBhcnR5SWRlbnRpZmljYXRpb24vY2JjOklEW0BzY2hlbWVJRD0nVktOJ10iLz48YnIvPgogICAgICAgICAgVi5ELjogPHhzbDp2YWx1ZS1vZiBzZWxlY3Q9Ii8vY2FjOkFjY291bnRpbmdTdXBwbGllclBhcnR5L2NhYzpQYXJ0eS9jYWM6UGFydHlUYXhTY2hlbWUvY2FjOlRheFNjaGVtZS9jYmM6TmFtZSIvPjwvZGl2PgogICAgICAgIDxkaXYgY2xhc3M9ImJveCI+PGI+U0FZSU48L2I+PGJyLz4KICAgICAgICAgIDx4c2w6dmFsdWUtb2Ygc2VsZWN0PSIvL2NhYzpBY2NvdW50aW5nQ3VzdG9tZXJQYXJ0eS9jYWM6UGFydHkvY2FjOlBhcnR5TmFtZS9jYmM6TmFtZSIvPgogICAgICAgICAgPHhzbDp2YWx1ZS1vZiBzZWxlY3Q9Ii8vY2FjOkFjY291bnRpbmdDdXN0b21lclBhcnR5L2NhYzpQYXJ0eS9jYWM6UGVyc29uL2NiYzpGaXJzdE5hbWUiLz48eHNsOnRleHQ+IDwveHNsOnRleHQ+CiAgICAgICAgICA8eHNsOnZhbHVlLW9mIHNlbGVjdD0iLy9jYWM6QWNjb3VudGluZ0N1c3RvbWVyUGFydHkvY2FjOlBhcnR5L2NhYzpQZXJzb24vY2JjOkZhbWlseU5hbWUiLz48YnIvPgogICAgICAgICAgPHhzbDp2YWx1ZS1vZiBzZWxlY3Q9Ii8vY2FjOkFjY291bnRpbmdDdXN0b21lclBhcnR5L2NhYzpQYXJ0eS9jYWM6UGFydHlJZGVudGlmaWNhdGlvbi9jYmM6SUQvQHNjaGVtZUlEIi8+OgogICAgICAgICAgPHhzbDp2YWx1ZS1vZiBzZWxlY3Q9Ii8vY2FjOkFjY291bnRpbmdDdXN0b21lclBhcnR5L2NhYzpQYXJ0eS9jYWM6UGFydHlJZGVudGlmaWNhdGlvbi9jYmM6SUQiLz48L2Rpdj4KICAgICAgICA8ZGl2IGNsYXNzPSJib3giPkZhdHVyYSBObzogPGI+PHhzbDp2YWx1ZS1vZiBzZWxlY3Q9Ii9pbnY6SW52b2ljZS9jYmM6SUQiLz48L2I+PGJyLz4KICAgICAgICAgIFRhcmloOiA8eHNsOnZhbHVlLW9mIHNlbGVjdD0iL2ludjpJbnZvaWNlL2NiYzpJc3N1ZURhdGUiLz48YnIvPgogICAgICAgICAgRVRUTjogPHhzbDp2YWx1ZS1vZiBzZWxlY3Q9Ii9pbnY6SW52b2ljZS9jYmM6VVVJRCIvPjwvZGl2PgogICAgICA8L2Rpdj4KICAgICAgPHRhYmxlPjx0cj48dGg+U8SxcmE8L3RoPjx0aD5NYWwvSGl6bWV0PC90aD48dGg+TWlrdGFyPC90aD48dGg+QmlyaW0gRml5YXQ8L3RoPjx0aD5LRFYgJTwvdGg+PHRoPlR1dGFyPC90aD48L3RyPgogICAgICAgIDx4c2w6Zm9yLWVhY2ggc2VsZWN0PSIvL2NhYzpJbnZvaWNlTGluZSI+CiAgICAgICAgICA8dHI+PHRkPjx4c2w6dmFsdWUtb2Ygc2VsZWN0PSJjYmM6SUQiLz48L3RkPjx0ZD48eHNsOnZhbHVlLW9mIHNlbGVjdD0iY2FjOkl0ZW0vY2JjOk5hbWUiLz48L3RkPgogICAgICAgICAgPHRkIGNsYXNzPSJyIj48eHNsOnZhbHVlLW9mIHNlbGVjdD0iY2JjOkludm9pY2VkUXVhbnRpdHkiLz48L3RkPgogICAgICAgICAgPHRkIGNsYXNzPSJyIj48eHNsOnZhbHVlLW9mIHNlbGVjdD0iZm9ybWF0LW51bWJlcihjYWM6UHJpY2UvY2JjOlByaWNlQW1vdW50LCcjLCMjMC4wMCcpIi8+PC90ZD4KICAgICAgICAgIDx0ZCBjbGFzcz0iciI+PHhzbDp2YWx1ZS1vZiBzZWxlY3Q9ImNhYzpUYXhUb3RhbC9jYWM6VGF4U3VidG90YWwvY2JjOlBlcmNlbnQiLz48L3RkPgogICAgICAgICAgPHRkIGNsYXNzPSJyIj48eHNsOnZhbHVlLW9mIHNlbGVjdD0iZm9ybWF0LW51bWJlcihjYmM6TGluZUV4dGVuc2lvbkFtb3VudCwnIywjIzAuMDAnKSIvPjwvdGQ+PC90cj4KICAgICAgICA8L3hzbDpmb3ItZWFjaD4KICAgICAgPC90YWJsZT4KICAgICAgPHRhYmxlIHN0eWxlPSJ3aWR0aDo0MCU7bWFyZ2luLWxlZnQ6NjAlO21hcmdpbi10b3A6OHB4Ij4KICAgICAgICA8dHI+PHRoPk1hbCBIaXptZXQgVG9wbGFtPC90aD48dGQgY2xhc3M9InIiPjx4c2w6dmFsdWUtb2Ygc2VsZWN0PSJmb3JtYXQtbnVtYmVyKC8vY2FjOkxlZ2FsTW9uZXRhcnlUb3RhbC9jYmM6TGluZUV4dGVuc2lvbkFtb3VudCwnIywjIzAuMDAnKSIvPjwvdGQ+PC90cj4KICAgICAgICA8dHI+PHRoPkhlc2FwbGFuYW4gS0RWPC90aD48dGQgY2xhc3M9InIiPjx4c2w6dmFsdWUtb2Ygc2VsZWN0PSJmb3JtYXQtbnVtYmVyKC9pbnY6SW52b2ljZS9jYWM6VGF4VG90YWwvY2JjOlRheEFtb3VudCwnIywjIzAuMDAnKSIvPjwvdGQ+PC90cj4KICAgICAgICA8dHI+PHRoPsOWZGVuZWNlayBUdXRhcjwvdGg+PHRkIGNsYXNzPSJyIj48Yj48eHNsOnZhbHVlLW9mIHNlbGVjdD0iZm9ybWF0LW51bWJlcigvL2NhYzpMZWdhbE1vbmV0YXJ5VG90YWwvY2JjOlBheWFibGVBbW91bnQsJyMsIyMwLjAwJykiLz4KICAgICAgICAgIDx4c2w6dGV4dD4gPC94c2w6dGV4dD48eHNsOnZhbHVlLW9mIHNlbGVjdD0iL2ludjpJbnZvaWNlL2NiYzpEb2N1bWVudEN1cnJlbmN5Q29kZSIvPjwvYj48L3RkPjwvdHI+CiAgICAgIDwvdGFibGU+CiAgICAgIDx4c2w6Zm9yLWVhY2ggc2VsZWN0PSIvaW52Okludm9pY2UvY2JjOk5vdGUiPjxwPjx4c2w6dmFsdWUtb2Ygc2VsZWN0PSIuIi8+PC9wPjwveHNsOmZvci1lYWNoPgogICAgPC9ib2R5PjwvaHRtbD4KICA8L3hzbDp0ZW1wbGF0ZT4KPC94c2w6c3R5bGVzaGVldD4K</cbc:EmbeddedDocumentBinaryObject></cac:Attachment>
+  </cac:AdditionalDocumentReference>
+  <cac:AccountingSupplierParty><cac:Party>
+      <cbc:WebsiteURI>ornek.invalid</cbc:WebsiteURI>
+      <cac:PartyIdentification><cbc:ID schemeID="VKN">1234567890</cbc:ID></cac:PartyIdentification>
+      <cac:PartyName><cbc:Name>Örnek Yazılım A.Ş.</cbc:Name></cac:PartyName>
+      <cac:PostalAddress><cbc:StreetName>Deneme Caddesi</cbc:StreetName><cbc:BuildingNumber>1</cbc:BuildingNumber>
+        <cbc:CitySubdivisionName>Merkez</cbc:CitySubdivisionName><cbc:CityName>Ankara</cbc:CityName><cbc:PostalZone>06000</cbc:PostalZone>
+        <cac:Country><cbc:Name>Türkiye</cbc:Name></cac:Country></cac:PostalAddress>
+      <cac:PartyTaxScheme><cac:TaxScheme><cbc:Name>Örnek Vergi Dairesi</cbc:Name></cac:TaxScheme></cac:PartyTaxScheme>
+      <cac:Contact><cbc:Telephone>0312 000 00 00</cbc:Telephone><cbc:ElectronicMail>fatura@ornek.invalid</cbc:ElectronicMail></cac:Contact>
+      
+    </cac:Party></cac:AccountingSupplierParty>
+  <cac:AccountingCustomerParty><cac:Party>
+      <cbc:WebsiteURI></cbc:WebsiteURI>
+      <cac:PartyIdentification><cbc:ID schemeID="TCKN">11111111110</cbc:ID></cac:PartyIdentification>
+      
+      <cac:PostalAddress><cbc:StreetName>Örnek Mahallesi Kuş Sokak</cbc:StreetName><cbc:BuildingNumber>7</cbc:BuildingNumber>
+        <cbc:CitySubdivisionName>Merkez</cbc:CitySubdivisionName><cbc:CityName>Bursa</cbc:CityName><cbc:PostalZone>16000</cbc:PostalZone>
+        <cac:Country><cbc:Name>Türkiye</cbc:Name></cac:Country></cac:PostalAddress>
+      
+      <cac:Contact><cbc:Telephone></cbc:Telephone><cbc:ElectronicMail></cbc:ElectronicMail></cac:Contact>
+      <cac:Person><cbc:FirstName>Ayşe</cbc:FirstName><cbc:FamilyName>Örnekoğlu</cbc:FamilyName></cac:Person>
+    </cac:Party></cac:AccountingCustomerParty>
+  <cac:PaymentMeans><cbc:PaymentMeansCode>42</cbc:PaymentMeansCode><cbc:PaymentDueDate>2026-12-17</cbc:PaymentDueDate></cac:PaymentMeans>
+  <cac:TaxTotal><cbc:TaxAmount currencyID="TRY">194.98</cbc:TaxAmount><cac:TaxSubtotal><cbc:TaxableAmount currencyID="TRY">974.90</cbc:TaxableAmount><cbc:TaxAmount currencyID="TRY">194.98</cbc:TaxAmount><cbc:Percent>20</cbc:Percent>
+        <cac:TaxCategory><cac:TaxScheme><cbc:Name>KDV</cbc:Name><cbc:TaxTypeCode>0015</cbc:TaxTypeCode></cac:TaxScheme></cac:TaxCategory></cac:TaxSubtotal></cac:TaxTotal>
+  <cac:LegalMonetaryTotal>
+    <cbc:LineExtensionAmount currencyID="TRY">974.90</cbc:LineExtensionAmount>
+    <cbc:TaxExclusiveAmount currencyID="TRY">974.90</cbc:TaxExclusiveAmount>
+    <cbc:TaxInclusiveAmount currencyID="TRY">1169.88</cbc:TaxInclusiveAmount>
+    <cbc:AllowanceTotalAmount currencyID="TRY">0.00</cbc:AllowanceTotalAmount>
+    <cbc:PayableAmount currencyID="TRY">1169.88</cbc:PayableAmount>
+  </cac:LegalMonetaryTotal>
+  <cac:InvoiceLine>
+      <cbc:ID>1</cbc:ID>
+      <cbc:InvoicedQuantity unitCode="C62">1</cbc:InvoicedQuantity>
+      <cbc:LineExtensionAmount currencyID="TRY">899.90</cbc:LineExtensionAmount>
+      
+      <cac:TaxTotal><cbc:TaxAmount currencyID="TRY">179.98</cbc:TaxAmount>
+        <cac:TaxSubtotal><cbc:TaxableAmount currencyID="TRY">899.90</cbc:TaxableAmount><cbc:TaxAmount currencyID="TRY">179.98</cbc:TaxAmount><cbc:Percent>20</cbc:Percent>
+          <cac:TaxCategory><cac:TaxScheme><cbc:Name>KDV</cbc:Name><cbc:TaxTypeCode>0015</cbc:TaxTypeCode></cac:TaxScheme></cac:TaxCategory></cac:TaxSubtotal></cac:TaxTotal>
+      <cac:Item><cbc:Name>Kablosuz klavye</cbc:Name><cac:SellersItemIdentification><cbc:ID>KOD-001</cbc:ID></cac:SellersItemIdentification></cac:Item>
+      <cac:Price><cbc:PriceAmount currencyID="TRY">899.90</cbc:PriceAmount></cac:Price>
+    </cac:InvoiceLine><cac:InvoiceLine>
+      <cbc:ID>2</cbc:ID>
+      <cbc:InvoicedQuantity unitCode="C62">1</cbc:InvoicedQuantity>
+      <cbc:LineExtensionAmount currencyID="TRY">75.00</cbc:LineExtensionAmount>
+      
+      <cac:TaxTotal><cbc:TaxAmount currencyID="TRY">15.00</cbc:TaxAmount>
+        <cac:TaxSubtotal><cbc:TaxableAmount currencyID="TRY">75.00</cbc:TaxableAmount><cbc:TaxAmount currencyID="TRY">15.00</cbc:TaxAmount><cbc:Percent>20</cbc:Percent>
+          <cac:TaxCategory><cac:TaxScheme><cbc:Name>KDV</cbc:Name><cbc:TaxTypeCode>0015</cbc:TaxTypeCode></cac:TaxScheme></cac:TaxCategory></cac:TaxSubtotal></cac:TaxTotal>
+      <cac:Item><cbc:Name>Kargo</cbc:Name><cac:SellersItemIdentification><cbc:ID>KOD-002</cbc:ID></cac:SellersItemIdentification></cac:Item>
+      <cac:Price><cbc:PriceAmount currencyID="TRY">75.00</cbc:PriceAmount></cac:Price>
+    </cac:InvoiceLine>
+</Invoice>
